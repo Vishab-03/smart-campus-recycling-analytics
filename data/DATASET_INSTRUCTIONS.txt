@@ -1,0 +1,2 @@
+Download a CSV export from the OECD Data Explorer linked in README.md and save it here as oecd_municipal_waste.csv.
+The dataset is not bundled because it is maintained by OECD and should be downloaded from the source.
